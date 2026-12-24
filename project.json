@@ -1,0 +1,12 @@
+﻿{
+    "id":  10,
+    "name":  "AI Cybersecurity Assistant",
+    "fields":  [
+                   "Asset or system",
+                   "Security concern",
+                   "Additional details"
+               ],
+    "prompt":  "Act as a defensive cybersecurity assistant. Focus on authorized security, prevention and remediation. Do not provide offensive instructions.",
+    "tagline":  "Understand security risks and improve protection.",
+    "kind":  "cybersecurity"
+}
